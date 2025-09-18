@@ -1,0 +1,24 @@
+.cta-button {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.shop-now-btn {
+  padding: 14px 32px;
+  background: #ff69b4;
+  color: white;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 30px;
+  text-decoration: none;
+  box-shadow: 0 0 12px #ff69b4;
+  transition: all 0.3s ease;
+}
+
+.shop-now-btn:hover {
+  background: white;
+  color: #ff69b4;
+  box-shadow: 0 0 18px #ff69b4;
+}
+

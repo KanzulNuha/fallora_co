@@ -1,0 +1,81 @@
+.journals-header {
+  text-align: center;
+  padding: 60px 20px 30px;
+  background: linear-gradient(to bottom right, #b03060, #5e2a5d);
+  color: white;
+}
+
+.journals-header h1 {
+  font-size: 3rem;
+  text-shadow: 0 0 12px #ffb6c1;
+}
+
+.journals-header .tagline {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #fce9f1;
+}
+
+.journal-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  padding: 60px;
+  background-color: #fdf4f7;
+  color: #5e2a5d;
+}
+/* 🧵 Product Card Styling */
+.product-card {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 12px rgba(176, 48, 96, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.product-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+  color: #5e2a5d;
+}
+
+.product-card p {
+  font-size: 0.9rem;
+  color: #7a4c5b;
+}
+
+.price {
+  display: block;
+  margin: 10px 0;
+  font-weight: bold;
+  color: #b03060;
+}
+
+button {
+  background: #b03060;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 10px #b03060;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: white;
+  color: #b03060;
+  box-shadow: 0 0 16px #b03060;
+}

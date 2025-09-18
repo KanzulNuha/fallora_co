@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fallora</title>
+  <link rel="stylesheet" href="navbar.css"/>
+  <link rel="stylesheet" href="home.css"/>
+  <link rel="stylesheet" href="index.css"/>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- nav bar -->
+<nav class="navbar">
+  <input type="checkbox" id="nav-toggle" class="nav-toggle">
+  <label for="nav-toggle" class="nav-toggle-label">&#9776;</label>
+  <ul class="nav-links">
+    <li><a href="#index">Home</a></li>
+    <li><a href="shop.html">Shop Now</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+
+  <div class="logo-container">
+    <!-- Replace with your actual logo -->
+    <img src="your-logo.png" alt="Fallora Logo" class="logo" />
+  </div>
+
+  <div class="fallora-container">
+    <span class="letter">F</span>
+    <span class="letter">A</span>
+    <span class="letter">L</span>
+    <span class="letter">L</span>
+    <span class="letter">O</span>
+    <span class="letter">R</span>
+    <span class="letter">A</span>
+  </div>
+
+  <div class="content">
+    <h2>Write. Plan. Bloom.</h2>
+  </div>
+
+  
+  <div class="cta-button">
+  <a href="shop.html" class="shop-now-btn">Make It Yours</a>
+</div>
+
+
+
+  <!-- Sparkles -->
+  <script>
+    for (let i = 0; i < 50; i++) {
+      const sparkle = document.createElement('div');
+      sparkle.className = 'sparkle';
+      sparkle.style.left = `${Math.random() * 100}vw`;
+      sparkle.style.top = `${Math.random() * 100}vh`;
+      sparkle.style.animationDelay = `${Math.random() * 10}s`;
+      document.body.appendChild(sparkle);
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,93 @@
+body {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      background: linear-gradient(-45deg, #1a1a1a, #ff69b4, #1a1a1a);
+      background-size: 400% 400%;
+      animation: gradientShift 15s ease infinite;
+      color: white;
+      overflow: hidden;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .logo-container {
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .logo {
+      width: 80px;
+      height: auto;
+      filter: drop-shadow(0 0 8px #ff69b4);
+    }
+
+    .fallora-container {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 40px;
+    }
+
+    .letter {
+      font-size: 5rem;
+      font-weight: 600;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1s forwards;
+      color: #fff;
+      text-shadow: 0 0 20px #ff69b4, 0 0 40px #ff69b4;
+    }
+
+    .letter:nth-child(1) { animation-delay: 0.2s; }
+    .letter:nth-child(2) { animation-delay: 0.4s; }
+    .letter:nth-child(3) { animation-delay: 0.6s; }
+    .letter:nth-child(4) { animation-delay: 0.8s; }
+    .letter:nth-child(5) { animation-delay: 1.0s; }
+    .letter:nth-child(6) { animation-delay: 1.2s; }
+    .letter:nth-child(7) { animation-delay: 1.4s; }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .content {
+      text-align: center;
+      margin-top: 40px;
+      opacity: 0;
+      animation: fadeIn 2s ease forwards;
+      animation-delay: 2s;
+      font-size: 1.2rem;
+      font-style: italic;
+      color: #ffe4f1;
+      text-shadow: 0 0 10px #ffb6c1;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    .sparkle {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background: white;
+      border-radius: 50%;
+      animation: sparkleMove 10s linear infinite;
+    }
+
+    @keyframes sparkleMove {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-100vh); opacity: 0; }
+    }
+  
